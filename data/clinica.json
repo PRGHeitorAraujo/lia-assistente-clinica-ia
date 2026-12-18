@@ -1,0 +1,29 @@
+{
+  "nome": "Clínica Vida+ (fictícia)",
+  "endereco": "Av. Boa Viagem, 1000 - Recife/PE",
+  "telefone": "(81) 3000-0000",
+  "whatsapp": "(81) 99999-0000",
+  "horario_funcionamento": "Segunda a sexta, das 7h às 19h; sábado, das 7h às 12h. Não abrimos aos domingos e feriados.",
+  "convenios": ["Unimed", "Bradesco Saúde", "SulAmérica", "Hapvida", "Amil"],
+  "politicas": {
+    "agendamento": "Consultas e exames podem ser agendados pelo WhatsApp, pelo telefone ou na recepção. É preciso informar nome completo, CPF e convênio (se houver).",
+    "cancelamento": "Cancelamentos ou remarcações devem ser feitos com pelo menos 24 horas de antecedência, sem custo.",
+    "atraso": "Há tolerância de 15 minutos de atraso. Depois disso, a consulta pode ser remarcada.",
+    "documentos": "Leve documento com foto, carteirinha do convênio e o pedido médico (no caso de exames).",
+    "resultados": "Os resultados de exames laboratoriais ficam prontos em até 3 dias úteis e podem ser retirados na recepção ou acessados pelo portal do paciente."
+  },
+  "especialidades": [
+    {"nome": "Clínica Geral", "valor_particular": 180, "dias": "Segunda a sábado"},
+    {"nome": "Cardiologia", "valor_particular": 280, "dias": "Terça e quinta"},
+    {"nome": "Dermatologia", "valor_particular": 250, "dias": "Segunda e quarta"},
+    {"nome": "Pediatria", "valor_particular": 220, "dias": "Segunda a sexta"},
+    {"nome": "Ginecologia", "valor_particular": 260, "dias": "Quarta e sexta"}
+  ],
+  "exames": [
+    {"nome": "Hemograma", "valor_particular": 35, "preparo": "Jejum não é obrigatório. Evite exercícios intensos nas 24 horas anteriores."},
+    {"nome": "Glicemia de jejum", "valor_particular": 25, "preparo": "Jejum de 8 horas. Pode beber água."},
+    {"nome": "Colesterol total e frações", "valor_particular": 60, "preparo": "Jejum de 12 horas. Evite bebidas alcoólicas nas 72 horas anteriores."},
+    {"nome": "Ultrassom de abdome total", "valor_particular": 220, "preparo": "Jejum de 8 horas. Tome 1 comprimido de simeticona na noite anterior, se o seu médico indicar."},
+    {"nome": "Eletrocardiograma", "valor_particular": 90, "preparo": "Não precisa de jejum. Evite cremes ou óleos no tórax no dia do exame."}
+  ]
+}
